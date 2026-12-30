@@ -1,4 +1,4 @@
-FROM jenkins/jenkins:2.596-jdk21
+FROM jenkins/jenkins:2.596-jdk25
 LABEL maintainer="Analyser <analyser@gmail.com>"
 
 ARG user=jenkins
